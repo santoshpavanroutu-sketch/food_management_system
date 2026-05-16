@@ -1,0 +1,18 @@
+{
+  "name": "food-management-system",
+  "version": "1.0.0",
+  "description": "Food Management System - Django backend with React frontend",
+  "private": true,
+  "scripts": {
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm build",
+    "test": "cd frontend && npm test",
+    "install-all": "npm install && cd frontend && npm install",
+    "dev-backend": "python manage.py runserver",
+    "dev-frontend": "cd frontend && npm start",
+    "eject": "cd frontend && npm eject"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
